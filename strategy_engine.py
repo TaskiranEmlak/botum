@@ -2197,9 +2197,9 @@ class StrategyEngine:
             plus_di = features.get('plus_di', 0)
             minus_di = features.get('minus_di', 0)
             
-            # Rejimleri Tanımla
-            is_strong_bull = (adx > 30 and plus_di > minus_di)
-            is_strong_bear = (adx > 30 and minus_di > plus_di)
+            # Rejimleri Tanımla (40'a yükseltildi - daha az veto)
+            is_strong_bull = (adx > 40 and plus_di > minus_di)
+            is_strong_bear = (adx > 40 and minus_di > plus_di)
             is_sideways = (adx < 20)
             
             # Veto Kuralları ("THE TREND IS GOD")
@@ -2439,8 +2439,8 @@ class StrategyEngine:
 
             
             # --- 4. THE JUDGE (NexusAI - LLM Verification) ---
-            # Yargıç sadece yüksek güvenli sinyallerde ("Ben çok eminim" denilenlerde) devreye girer.
-            # Düşük güvenli sinyaller ("Ufak bir deneyelim") Yargıç'ı meşgul etmez.
+            # Yargıç sadece yüksek güvenli sinyallerde (\"Ben çok eminim\" denilenlerde) devreye girer.
+            # Düşük güvenli sinyaller (\"Ufak bir deneyelim\") Yargıç'ı meşgul etmez.
             
             judge_veto = False
             judge_reason = "Not Consulted"
@@ -2455,9 +2455,13 @@ class StrategyEngine:
                     final_confidence
                 )
                 
+                # ⚠️ ÖĞRENME MODU: Veto yerine sadece confidence adjustment uygula
+                # Beyin henüz öğrenme aşamasında - sinyalleri geçir, sonuçlardan öğren
                 if not nexus_result['approved']:
-                    judge_veto = True
-                    judge_reason = f"VETO by NexusAI: {nexus_result['reasoning']}"
+                    # Veto yerine negatif confidence adjustment
+                    final_confidence += nexus_result.get('confidence_adj', -0.05)
+                    judge_reason = f"WARNING by NexusAI: {nexus_result['reasoning']}"
+                    council_log.append(f"4️⃣ JUDGE (LLM): {judge_reason} (Veto → Warning)")
                 else:
                     # Yargıç da onaylarsa güveni perçinle
                     final_confidence += nexus_result.get('confidence_adjustment', 0)
@@ -2469,11 +2473,11 @@ class StrategyEngine:
                  council_log.append("4️⃣ JUDGE: Pasif")
             
             
-            # --- FINAL VERDICT ---
-            if judge_veto:
-                logger.info(f"🏛️ COUNCIL VETO ({symbol}): {judge_reason}")
-                logger.info("\n".join(["   " + l for l in council_log]))
-                return False
+            # --- FINAL VERDICT --- (VETO DEVRE DIŞI)
+            # if judge_veto:
+            #     logger.info(f"🏛️ COUNCIL VETO ({symbol}): {judge_reason}")
+            #     logger.info("\\n".join(["   " + l for l in council_log]))
+            #     return False
 
             
             # ATR değerini al (volatility-based risk management için)

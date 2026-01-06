@@ -399,7 +399,7 @@ class UltraFastBrain:
         # Alt bilesenler
         self.thompson = ThompsonSampler()
         self.hasher = FeatureHasher()
-        self.tracker = SlidingWindowTracker(window_size=30)
+        self.tracker = SlidingWindowTracker(window_size=50)  # 30 → 50 (daha stabil öğrenme)
         
         # Ensemble - ONCE olustur (restore icin gerekli)
         self.ensemble = EnsembleDecisionMaker(self.thompson, self.hasher, self.tracker)

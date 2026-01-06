@@ -489,5 +489,297 @@
     "state": "UNKNOWN_AFTERNOON_UNKNOWN",
     "epsilon": 0.15,
     "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-05T18:47:40.591848",
+    "action": "INC_MIN_CONFIDENCE_HIGH",
+    "changes": [
+      "MIN_CONFIDENCE_HIGH: 0.74 → 0.76",
+      "(korele) MIN_CONFIDENCE_MEDIUM: 0.67 → 0.68"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_EVENING_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-05T18:53:23.288838",
+    "action": "DEC_MIN_CONFIDENCE_LOW",
+    "changes": [
+      "MIN_CONFIDENCE_LOW: 0.6 → 0.55"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_EVENING_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-05T18:58:23.316429",
+    "action": "INC_MIN_CONFIDENCE_HIGH",
+    "changes": [
+      "MIN_CONFIDENCE_HIGH: 0.76 → 0.78",
+      "(korele) MIN_CONFIDENCE_MEDIUM: 0.68 → 0.69"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_EVENING_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-05T19:01:42.555986",
+    "action": "INC_MIN_CONFIDENCE_HIGH",
+    "changes": [
+      "MIN_CONFIDENCE_HIGH: 0.78 → 0.8",
+      "(korele) MIN_CONFIDENCE_MEDIUM: 0.69 → 0.7"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_EVENING_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-05T19:06:42.581493",
+    "action": "INC_MIN_CONFIDENCE_HIGH",
+    "changes": [
+      "MIN_CONFIDENCE_HIGH: 0.8 → 0.82"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_EVENING_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-05T19:12:43.197339",
+    "action": "INC_MIN_CONFIDENCE_HIGH",
+    "changes": [
+      "MIN_CONFIDENCE_HIGH: 0.82 → 0.84"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_EVENING_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-05T19:17:43.220365",
+    "action": "DEC_MIN_PRICE_CHANGE_5M",
+    "changes": [
+      "MIN_PRICE_CHANGE_5M: 0.15 → 0.1"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_EVENING_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-05T19:22:43.238554",
+    "action": "INC_MIN_CONFIDENCE_HIGH",
+    "changes": [
+      "MIN_CONFIDENCE_HIGH: 0.84 → 0.85"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_EVENING_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-06T08:16:13.527275",
+    "action": "DEC_MAX_STOCH_K",
+    "changes": [
+      "MAX_STOCH_K: 70 → 65"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_MORNING_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-06T09:36:17.576368",
+    "action": "DEC_MIN_CONFIDENCE_LOW",
+    "changes": [
+      "MIN_CONFIDENCE_LOW: 0.55 → 0.53"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_MORNING_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-06T11:11:20.487218",
+    "action": "DEC_MIN_CONFIDENCE_LOW",
+    "changes": [
+      "MIN_CONFIDENCE_LOW: 0.53 → 0.51"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_MORNING_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-06T12:36:20.805606",
+    "action": "INC_MIN_PRICE_CHANGE_5M",
+    "changes": [
+      "MIN_PRICE_CHANGE_5M: 0.1 → 0.15"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_AFTERNOON_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-06T13:06:20.899243",
+    "action": "INC_MAX_ATR_PERCENT",
+    "changes": [
+      "MAX_ATR_PERCENT: 2.9 → 3.0",
+      "(korele) MIN_PRICE_CHANGE_5M: 0.15 → 0.17"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_AFTERNOON_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-06T14:34:35.425458",
+    "action": "INC_MIN_CONFIDENCE_LOW",
+    "changes": [
+      "MIN_CONFIDENCE_LOW: 0.51 → 0.53"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_AFTERNOON_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-06T15:09:35.598321",
+    "action": "DEC_MIN_PRICE_CHANGE_5M",
+    "changes": [
+      "MIN_PRICE_CHANGE_5M: 0.17 → 0.12"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_AFTERNOON_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-06T15:54:35.797589",
+    "action": "INC_MIN_PRICE_CHANGE_5M",
+    "changes": [
+      "MIN_PRICE_CHANGE_5M: 0.12 → 0.17"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_AFTERNOON_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-06T15:59:35.837544",
+    "action": "DEC_MIN_PRICE_CHANGE_5M",
+    "changes": [
+      "MIN_PRICE_CHANGE_5M: 0.17 → 0.12"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_AFTERNOON_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
+  },
+  {
+    "timestamp": "2026-01-06T16:29:35.988981",
+    "action": "INC_MIN_PRICE_CHANGE_5M",
+    "changes": [
+      "MIN_PRICE_CHANGE_5M: 0.12 → 0.17"
+    ],
+    "stats_before": {
+      "win_rate": 0,
+      "avg_pnl": 0,
+      "total_pnl": 0,
+      "trade_count": 0
+    },
+    "state": "UNKNOWN_AFTERNOON_UNKNOWN",
+    "epsilon": 0.15,
+    "reason": "Q-Learning optimization"
   }
 ]

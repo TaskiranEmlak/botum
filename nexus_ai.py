@@ -363,21 +363,20 @@ JSON cevap: {{"exit": true/false, "reason": "max 15 kelime"}}"""
     def _offline_analysis(self, prompt: str) -> str:
         """
         Offline analiz (son çare)
-        ⚠️ CRITICAL FIX: Artık approved: TRUE dönüyor!
-        Neden: API çalışmazken sinyalleri engellemek yerine, diğer beyinlerin kararına güvenmeliyiz.
+        DENGELİ YAKLAŞIM: Sinyali geçir ama düşük güvenle, diğer beyinler karar versin
         """
-        logger.warning("🔌 NEXUS AI: Offline mod aktif - Diğer beyinlerin kararına güveniliyor")
+        logger.warning("🔌 NEXUS AI: Offline mod - Düşük güvenle devam, dikkatli ol!")
         
         if "sinyal" in prompt.lower() or "approved" in prompt.lower():
-            # ⚠️ BEFORE: approved: false -> tüm ~%70 güvenli sinyalleri REDDETTİK
-            # ⚠️ AFTER: approved: true -> sinyali geçir, diğer beyinler filtreledi zaten
-            return '{"approved": true, "recommendation": "HOLD", "confidence_adj": 0, "reasoning": "API offline - diğer beyinlere güveniliyor", "risk": "MEDIUM"}'
+            # Sinyali geçir ama confidence düşür, risk yükselt
+            # Diğer beyinler (God Mode, Ultra Fast) nihai kararı verecek
+            return '{"approved": true, "recommendation": "HOLD", "confidence_adj": -0.10, "reasoning": "API offline - düşük güven", "risk": "HIGH"}'
         elif "optimizasyon" in prompt.lower() or "changes" in prompt.lower():
-            return '{"changes": [], "assessment": "API offline"}'
+            return '{"changes": [], "assessment": "API offline - değişiklik yok"}'
         elif "exit" in prompt.lower() or "çıkış" in prompt.lower():
-            return '{"exit": false, "reason": "API offline"}'
+            return '{"exit": false, "reason": "API offline - pozisyonda kal"}'
         else:
-            return '{"sentiment": "NEUTRAL", "strength": 0.5, "advice": "API offline"}'
+            return '{"sentiment": "NEUTRAL", "strength": 0.3, "advice": "API offline - dikkatli ol"}'
     
     # ============================================================
     # ASYNC WRAPPERS (uyumluluk için)
@@ -484,8 +483,9 @@ def reset_nexus_ai():
 # ============================================================
 
 if __name__ == "__main__":
+    import os
     config = {
-        'groq_api_key': 'apikey'
+        'groq_api_key': os.environ.get('GROQ_API_KEY', '')  # 🔒 Güvenlik: Env'den oku
     }
     
     ai = NexusAI(config)

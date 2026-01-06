@@ -48,7 +48,7 @@ class GodModeBrain:
         self.exploration_rate = 0.1  # Epsilon - exploration vs exploitation
         
         # Adaptive thresholds
-        self.min_samples_for_decision = 5
+        self.min_samples_for_decision = 30  # 5 → 30 (istatistiksel anlam için)
         self.confidence_adjustment_rate = 0.02
         self.max_confidence_change = 0.15
         

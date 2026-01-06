@@ -375,8 +375,8 @@ class OmegaScalper:
         
         buy_score = sum(1 for v in buy_conditions.values() if v)
         
-        # Minimum 5/6 koşul sağlanmalı (SIKILAŞTIRILDI: 4 → 5)
-        min_conditions = 5
+        # Minimum 4/6 koşul sağlanmalı (5 çok katı idi)
+        min_conditions = 4
         
         if sell_score >= min_conditions and sell_score > buy_score:
             signal_type = SignalType.SELL

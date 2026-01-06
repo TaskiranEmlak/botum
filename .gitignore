@@ -2,3 +2,18 @@
 config_backup_*.json 
 config.json.backup_* 
 config.json 
+*.db
+*.db-wal
+*.db-shm
+.env
+*_memory.json
+optimizer_audit_log.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS
+.DS_Store
+Thumbs.db
